@@ -24,7 +24,7 @@
     "history": "4.10.1",
     "immutable": "4.2.4",
     "jshint": "2.13.6",
-    "jsonpath": "1.1.1",
+    "jsonpath": "1.2.0",
     "keycloak-js": "21.0.1",
     "luxon": "3.3.0",
     "moment": "2.29.4",
